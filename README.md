@@ -6,8 +6,8 @@
 
 | # | Модуль | Статус | Ключевой результат |
 |---|---|---|---|
-| 01 | [micrograd](01-micrograd/) — scalar autograd + MLP | 🟡 in progress | — |
-| 02 | makemore — bigram → MLP LM + эксперимент | ⚪ | — |
+| 01 | [micrograd](01-micrograd/) — scalar autograd + MLP | ⏸ отложен | ручной backprop разобран на бумаге |
+| 02 | [makemore](02-makemore/) — bigram → MLP LM + эксперимент | 🟡 in progress | — |
 | 03 | GPT — decoder-only transformer | ⚪ | — |
 | 04 | BPE tokenizer, KV cache, sampling | ⚪ | — |
 

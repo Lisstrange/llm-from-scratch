@@ -14,5 +14,5 @@ dev = ["pytest>=8", "jupyter>=1.0"]
 dev = ["pytest>=8", "jupyter>=1.0"]
 
 [tool.pytest.ini_options]
-testpaths = ["01-micrograd"]
-pythonpath = ["01-micrograd"]
+testpaths = ["01-micrograd", "02-makemore"]
+pythonpath = ["01-micrograd", "02-makemore"]

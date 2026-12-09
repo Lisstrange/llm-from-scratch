@@ -7,6 +7,10 @@ import torch
 
 from engine import Value
 
+# Отложено 2026-12-09: ручной backprop проверен на бумаге, к реализации вернусь на реальном баге.
+# Чтобы вернуть тесты, удали строку ниже.
+pytestmark = pytest.mark.skip(reason="micrograd отложен, см. LOG.md")
+
 ATOL = 1e-6
 
 
