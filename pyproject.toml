@@ -1,0 +1,18 @@
+[project]
+name = "llm-from-scratch"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.5",      # эталон для сверки градиентов; на Mac работает CPU/MPS
+    "matplotlib>=3.9", # графики loss
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "jupyter>=1.0"]
+
+[dependency-groups]
+dev = ["pytest>=8", "jupyter>=1.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["01-micrograd"]
+pythonpath = ["01-micrograd"]
